@@ -97,8 +97,8 @@ importers:
         specifier: 16.5.1
         version: 16.5.1(@typescript-eslint/parser@8.75.0(eslint@9.39.2(jiti@2.7.0)(supports-color@7.2.0))(supports-color@7.2.0)(typescript@5.9.3))(eslint@9.39.2(jiti@2.7.0)(supports-color@7.2.0))(supports-color@7.2.0)(typescript@5.9.3)
       eslint-config-prettier:
-        specifier: 10.1.8
-        version: 10.1.8(eslint@9.39.2(jiti@2.7.0)(supports-color@7.2.0))
+        specifier: 10.2.0
+        version: 10.2.0(eslint@9.39.2(jiti@2.7.0)(supports-color@7.2.0))
       tailwindcss:
         specifier: 4.3.3
         version: 4.3.3
@@ -2065,8 +2065,8 @@ packages:
       typescript:
         optional: true
 
-  eslint-config-prettier@10.1.8:
-    resolution: {integrity: sha512-82GZUjRS0p/jganf6q1rEO25VSoHH0hKPCTrgillPjdI/3bgBhAE1QzHrHTizjpRvy6pGAvKjDJtk2pF9NDq8w==}
+  eslint-config-prettier@10.2.0:
+    resolution: {integrity: sha512-cHIX3FC55lfB6ZTW6Gim/z4/y5kXu+GMGvlU8TJ6QzZFMs3M4SPiUvTx1jp8F7lE/hPv0pXAB3J7AcBo/DINvA==}
     hasBin: true
     peerDependencies:
       eslint: '>=7.0.0'
@@ -4123,7 +4123,7 @@ snapshots:
   '@clerk/react@6.22.1(react-dom@19.2.8(react@19.2.8))(react@19.2.8)':
     dependencies:
       '@clerk/mosaic': 0.21.0(react-dom@19.2.8(react@19.2.8))(react@19.2.8)
-      '@clerk/shared': 4.53.3(react-dom@19.2.8(react@19.2.8))(react@19.2.8)
+      '@clerk/shared': 4.55.0(react-dom@19.2.8(react@19.2.8))(react@19.2.8)
       react: 19.2.8
       react-dom: 19.2.8(react@19.2.8)
 
@@ -5634,7 +5634,7 @@ snapshots:
       - eslint-plugin-import-x
       - supports-color
 
-  eslint-config-prettier@10.1.8(eslint@9.39.2(jiti@2.7.0)(supports-color@7.2.0)):
+  eslint-config-prettier@10.2.0(eslint@9.39.2(jiti@2.7.0)(supports-color@7.2.0)):
     dependencies:
       eslint: 9.39.2(jiti@2.7.0)(supports-color@7.2.0)
 
